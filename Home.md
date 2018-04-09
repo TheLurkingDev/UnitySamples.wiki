@@ -1,6 +1,4 @@
-Welcome to the UnitySamples wiki!
-
-**PersistToJson.cs**
+# PersistToJson.cs
 
 SimpleJSON is located here: http://wiki.unity3d.com/index.php/SimpleJSON
 
