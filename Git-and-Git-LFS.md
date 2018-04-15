@@ -50,7 +50,7 @@ Make .meta files visible to avoid broken object references.
 
 `Version Control / Mode: “Visible Meta Files”`
 
-This uses plain text serialization to avoid unresolvable merge conflicts. 
+Use plain text serialization to avoid unresolvable merge conflicts. 
 
 `Asset Serialization / Mode: “Force Text”` 
 
