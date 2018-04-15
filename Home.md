@@ -10,7 +10,7 @@ To set it up, download and install the Git LFS command line extension as documen
 
 https://git-lfs.github.com/
 
-Getting Started with Git Large File Storage
+### Getting Started with Git Large File Storage
 
 Download and install the Git command line extension. You only have to set up Git LFS once.
 
