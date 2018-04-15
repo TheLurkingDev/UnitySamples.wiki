@@ -8,7 +8,9 @@ In addition, depending on the platforms you intend to use for development, you s
 
 Put .gitignore in the working directory. It doesn't work if you put it in the .git (repository) directory.
 
-## Git Large File Storage Git Large File Storage (LFS) uses Git attributes to track large files with Git, while keeping them out of your actual repository. Note that this will only work if you use GitHub or a server that supports the Git LFS API.
+## Git Large File Storage
+
+Git Large File Storage (LFS) uses Git attributes to track large files with Git, while keeping them out of your actual repository. Note that this will only work if you use GitHub or a server that supports the Git LFS API.
 
 To set it up, download and install the Git LFS command line extension as documented on the Git LFS site.
 
