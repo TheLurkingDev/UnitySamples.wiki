@@ -26,7 +26,7 @@ Select the file types you'd like Git LFS to manage (or directly edit your .gitat
 
 `git lfs track "*.psd"` 
 
-Make sure .gitattributes is tracked
+Alternatively, use the .gitattributes file found within this UnitySamples repository. Place the file within the working directory alongside the .gitignore file. Ensure .gitattributes is tracked.
 
 `git add .gitattributes`
 
