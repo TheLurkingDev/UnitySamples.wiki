@@ -49,10 +49,62 @@ public class JsonLoader : MonoBehaviour
 
 ```
 
+
 The simple code above outputs the following to Unity's Console:
 
 ```
 Name: Babe Anderson
 Sex: Female
 babeGreeting: Well hello, handsome.
+```
+
+
+## Babe.json
+
+```
+{
+	"Babe": 
+	{
+		"Name": "Babe Anderson",
+		"Sex": "Female",
+		"DialogResponses": [
+			{
+				"Keyword": "greeting",
+				"Response": "Well hello, handsome.",
+				"Event":  "None"
+			},
+			{
+				"Keyword": "name",
+				"Response": "My name is Babe.",
+				"Event":  "None"
+			},
+			{
+				"Keyword": "job",
+				"Response": "I'm an escort, honey.",
+				"Event":  "None"
+			},
+			{
+				"Keyword": "date",
+				"Response": "Aren't you a little young?",
+				"Event":  "None"
+			},
+			{
+				"Keyword": "love",
+				"Response": "Thank you. Though I doubt you really mean it.",
+				"Event": "PlayerStatChange,Love,1"
+			},
+			{
+				"Keyword": "",
+				"Response": "Somethin' you wanna tell me, sugar?",
+				"Event":  "None"
+			},
+			{
+				"Keyword": "*",
+				"Response": "What?",
+				"Event":  "None"
+			}
+		]
+	}
+}
+
 ```
