@@ -20,8 +20,6 @@ This simple code file demonstrates loading a .json file (Babe.json) from the Res
 
 
 ```
-#!c#
-
 using SimpleJSON;
 using System.IO;
 using UnityEngine;
