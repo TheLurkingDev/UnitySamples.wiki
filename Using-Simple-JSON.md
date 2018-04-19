@@ -14,7 +14,7 @@ To use SimpleJSON in Unity you just have to copy the SimpleJSON.cs file into you
 ## JsonLoader.cs
 
 
-This simple code file demonstrates loading a .json file (Babe.json) from the Resources folder and parsing it with the help of SimpleJSON.cs. Specifically, a couple of properties for an in-game npc are fetched along with her dialog response to a specified keyword.
+This simple code file demonstrates loading a .json file (Babe.json) from the Resources folder and parsing it with the help of SimpleJSON.cs. Specifically, a couple of properties for an in-game NPC are fetched along with her dialog response to a specified keyword.
 
 [Pygments]: http://pygments.org/
 
@@ -50,7 +50,7 @@ public class JsonLoader : MonoBehaviour
 ```
 
 
-The simple code above outputs the following to Unity's Console:
+The code above outputs the following to Unity's Console:
 
 ```
 Name: Babe Anderson
