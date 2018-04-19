@@ -61,7 +61,7 @@ babeGreeting: Well hello, handsome.
 
 ## Babe.json
 
-```json
+```JSON
 {
 	"Babe": 
 	{
