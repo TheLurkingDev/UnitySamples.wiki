@@ -48,3 +48,11 @@ public class JsonLoader : MonoBehaviour
 }
 
 ```
+
+The simple code above outputs the following to Unity's Console:
+
+```
+Name: Babe Anderson
+Sex: Female
+babeGreeting: Well hello, handsome.
+```
