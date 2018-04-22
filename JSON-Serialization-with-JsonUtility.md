@@ -4,6 +4,13 @@ JsonUtility resides within the `UnityEngine` namespace. It can be used to serial
 
 Note that you can use JsonUtility in tandem with SimpleJSON.
 
+
+## Creating a Class To Use With JsonUtility
+
+For a class to be used with JsonUtility, it must be marked as `[Serializable]`.
+
+Also, its members cannot contain public properties. You must instead use public fields.
+
 [Pygments]: http://pygments.org/
 
 ### NpcResponse.cs
