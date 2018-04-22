@@ -1,4 +1,4 @@
-# PersistToJson.cs
+# SimpleJSON
 
 SimpleJSON is located here: http://wiki.unity3d.com/index.php/SimpleJSON
 
