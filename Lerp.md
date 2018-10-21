@@ -1,6 +1,6 @@
 This script resides on the game object to lerp.
 
-```
+```c#
 using UnityEngine;
 
 [ExecuteInEditMode]
